@@ -110,6 +110,10 @@ The code is four files in `Sources/`: `Core.swift` (token, API, model),
 `Store.swift` (polling), `Views.swift` (the panel) and `main.swift` (menu bar item).
 Issues and pull requests are welcome.
 
+## Author
+
+Built by [Himasha Herath](https://www.himasha.dev). The story of how and why it was built is in the [case study](https://www.himasha.dev/work/claude-usage).
+
 ## License
 
 [MIT](LICENSE)
